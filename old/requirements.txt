@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+soccerdata
+pandas
+jinja2
+python-multipart
+requests
